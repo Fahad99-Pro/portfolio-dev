@@ -1,0 +1,5581 @@
+[
+  {
+    "id": "lionel-messi",
+    "name": "Lionel Messi",
+    "shortName": "Messi",
+    "aliases": [
+      "Leo Messi",
+      "Lionel Andrés Messi",
+      "La Pulga"
+    ],
+    "acceptedAnswers": [
+      "lionel messi",
+      "messi",
+      "leo messi",
+      "lionel andres messi"
+    ],
+    "nationality": "Argentina",
+    "nationalityCode": "ARG",
+    "flag": "🇦🇷",
+    "dateOfBirth": "1987-06-24",
+    "position": "Forward",
+    "secondaryPositions": [
+      "Attacking Midfielder"
+    ],
+    "currentClub": "Inter Miami",
+    "formerClubs": [
+      "FC Barcelona",
+      "Paris Saint-Germain"
+    ],
+    "achievements": [
+      "FIFA World Cup 2022",
+      "8× Ballon d’Or",
+      "4× Champions League",
+      "Copa América 2021 & 2024"
+    ],
+    "biography": "Argentine forward widely regarded as the greatest player of all time. Record Ballon d’Or winner and 2022 World Cup champion.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "world-cup",
+      "ballon-dor",
+      "legend",
+      "barcelona"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents Argentina internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He spent most of his career at FC Barcelona before moving to Inter Miami.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the FIFA World Cup with Argentina in 2022.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He is the record winner of the Ballon d’Or with eight awards.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": true,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "cristiano-ronaldo",
+    "name": "Cristiano Ronaldo",
+    "shortName": "Cristiano Ronaldo",
+    "aliases": [
+      "CR7",
+      "Cristiano Ronaldo dos Santos Aveiro",
+      "Ronaldo"
+    ],
+    "acceptedAnswers": [
+      "cristiano ronaldo",
+      "cr7",
+      "cristiano ronaldo dos santos aveiro"
+    ],
+    "nationality": "Portugal",
+    "nationalityCode": "POR",
+    "flag": "🇵🇹",
+    "dateOfBirth": "1985-02-05",
+    "position": "Forward",
+    "secondaryPositions": [
+      "Left Winger"
+    ],
+    "currentClub": "Al-Nassr",
+    "formerClubs": [
+      "Sporting CP",
+      "Manchester United",
+      "Real Madrid",
+      "Juventus"
+    ],
+    "achievements": [
+      "5× Ballon d’Or",
+      "5× Champions League",
+      "Euro 2016",
+      "All-time top international scorer"
+    ],
+    "biography": "Portuguese forward and one of the greatest goalscorers in football history, with five Ballon d’Or awards.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "world-cup",
+      "ballon-dor",
+      "legend",
+      "real-madrid"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents Portugal internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Real Madrid, Manchester United and Juventus before joining Al-Nassr.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He is the all-time top scorer in men’s international football.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He has won the Ballon d’Or five times.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": true,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "neymar",
+    "name": "Neymar",
+    "shortName": "Neymar",
+    "aliases": [
+      "Neymar Jr",
+      "Neymar da Silva Santos Júnior"
+    ],
+    "acceptedAnswers": [
+      "neymar",
+      "neymar jr",
+      "neymar da silva santos junior"
+    ],
+    "nationality": "Brazil",
+    "nationalityCode": "BRA",
+    "flag": "🇧🇷",
+    "dateOfBirth": "1992-02-05",
+    "position": "Forward",
+    "secondaryPositions": [
+      "Left Winger"
+    ],
+    "currentClub": "Santos",
+    "formerClubs": [
+      "FC Barcelona",
+      "Paris Saint-Germain",
+      "Al-Hilal"
+    ],
+    "achievements": [
+      "Champions League 2015",
+      "Olympic gold 2016",
+      "Copa Libertadores 2011"
+    ],
+    "biography": "Brazilian forward known for dazzling skill, who held the world-record transfer fee when he joined PSG.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "barcelona",
+      "psg",
+      "brazil"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents Brazil internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for FC Barcelona and Paris Saint-Germain before returning to Santos.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won Olympic gold with Brazil at Rio 2016.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He holds the world-record transfer fee of €222 million.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "kylian-mbappe",
+    "name": "Kylian Mbappé",
+    "shortName": "Mbappé",
+    "aliases": [
+      "Kylian Mbappe",
+      "Kylian Mbappé Lottin"
+    ],
+    "acceptedAnswers": [
+      "kylian mbappe",
+      "mbappe",
+      "kylian mbappe lottin"
+    ],
+    "nationality": "France",
+    "nationalityCode": "FRA",
+    "flag": "🇫🇷",
+    "dateOfBirth": "1998-12-20",
+    "position": "Forward",
+    "secondaryPositions": [
+      "Left Winger"
+    ],
+    "currentClub": "Real Madrid",
+    "formerClubs": [
+      "AS Monaco",
+      "Paris Saint-Germain"
+    ],
+    "achievements": [
+      "FIFA World Cup 2018",
+      "World Cup Golden Boot 2022",
+      "Champions League 2024"
+    ],
+    "biography": "French forward and World Cup winner, famous for his explosive speed. Joined Real Madrid in 2024.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "world-cup",
+      "psg",
+      "real-madrid"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents France internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He joined Real Madrid after several seasons at Paris Saint-Germain.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the FIFA World Cup with France in 2018.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He scored a hat-trick in the 2022 World Cup final.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": true,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "erling-haaland",
+    "name": "Erling Haaland",
+    "shortName": "Haaland",
+    "aliases": [
+      "Erling Braut Haaland",
+      "Erling Braut Håland"
+    ],
+    "acceptedAnswers": [
+      "erling haaland",
+      "haaland",
+      "erling braut haaland"
+    ],
+    "nationality": "Norway",
+    "nationalityCode": "NOR",
+    "flag": "🇳🇴",
+    "dateOfBirth": "2000-07-21",
+    "position": "Forward",
+    "secondaryPositions": [],
+    "currentClub": "Manchester City",
+    "formerClubs": [
+      "Bryne FK",
+      "Molde FK",
+      "RB Salzburg",
+      "Borussia Dortmund"
+    ],
+    "achievements": [
+      "Champions League 2023",
+      "Premier League Golden Boot 2023 & 2024",
+      "FIFA U-20 World Cup Golden Boot 2019"
+    ],
+    "biography": "Norwegian striker and one of the most prolific goalscorers in the modern game, known for his power and pace.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "man-city",
+      "premier-league",
+      "striker"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents Norway internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He plays for Manchester City after spells at Borussia Dortmund and RB Salzburg.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He scored 36 Premier League goals in his debut season in England.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won the Champions League with Manchester City in 2023.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "mohamed-salah",
+    "name": "Mohamed Salah",
+    "shortName": "Salah",
+    "aliases": [
+      "Mo Salah",
+      "Mohamed Salah Ghaly"
+    ],
+    "acceptedAnswers": [
+      "mohamed salah",
+      "salah",
+      "mo salah"
+    ],
+    "nationality": "Egypt",
+    "nationalityCode": "EGY",
+    "flag": "🇪🇬",
+    "dateOfBirth": "1992-06-15",
+    "position": "Forward",
+    "secondaryPositions": [
+      "Right Winger"
+    ],
+    "currentClub": "Liverpool",
+    "formerClubs": [
+      "Al Mokawloon",
+      "FC Basel",
+      "Chelsea",
+      "Fiorentina",
+      "AS Roma"
+    ],
+    "achievements": [
+      "Champions League 2019",
+      "3× Premier League Golden Boot",
+      "2× Premier League title"
+    ],
+    "biography": "Egyptian forward and Liverpool icon, one of the Premier League’s greatest wingers.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "liverpool",
+      "premier-league",
+      "africa"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents Egypt internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He has played for Liverpool since 2017.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the Champions League with Liverpool in 2019.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He has won the Premier League Golden Boot three times.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "kevin-de-bruyne",
+    "name": "Kevin De Bruyne",
+    "shortName": "De Bruyne",
+    "aliases": [
+      "KDB",
+      "Kevin De Bruyne"
+    ],
+    "acceptedAnswers": [
+      "kevin de bruyne",
+      "de bruyne",
+      "kdb"
+    ],
+    "nationality": "Belgium",
+    "nationalityCode": "BEL",
+    "flag": "🇧🇪",
+    "dateOfBirth": "1991-06-28",
+    "position": "Midfielder",
+    "secondaryPositions": [
+      "Attacking Midfielder"
+    ],
+    "currentClub": "Napoli",
+    "formerClubs": [
+      "KRC Genk",
+      "Chelsea",
+      "Werder Bremen",
+      "VfL Wolfsburg",
+      "Manchester City"
+    ],
+    "achievements": [
+      "Champions League 2023",
+      "2× PFA Players’ Player of the Year",
+      "6× Premier League title"
+    ],
+    "biography": "Belgian playmaker regarded as one of the finest passers of the modern era.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "man-city",
+      "premier-league",
+      "playmaker"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents Belgium internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Midfielder.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He spent nine seasons at Manchester City before joining Napoli.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the Champions League with Manchester City in 2023.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He was named PFA Players’ Player of the Year twice.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "luka-modric",
+    "name": "Luka Modrić",
+    "shortName": "Modrić",
+    "aliases": [
+      "Luka Modric"
+    ],
+    "acceptedAnswers": [
+      "luka modric",
+      "modric"
+    ],
+    "nationality": "Croatia",
+    "nationalityCode": "CRO",
+    "flag": "🇭🇷",
+    "dateOfBirth": "1985-09-09",
+    "position": "Midfielder",
+    "secondaryPositions": [
+      "Central Midfielder"
+    ],
+    "currentClub": "AC Milan",
+    "formerClubs": [
+      "Dinamo Zagreb",
+      "Inter Zaprešić",
+      "Tottenham Hotspur",
+      "Real Madrid"
+    ],
+    "achievements": [
+      "Ballon d’Or 2018",
+      "6× Champions League",
+      "World Cup final 2018"
+    ],
+    "biography": "Croatian midfield maestro and Ballon d’Or winner, famous for his vision and longevity at the top.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "real-madrid",
+      "ballon-dor",
+      "midfielder"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents Croatia internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Midfielder.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He spent over a decade at Real Madrid before joining AC Milan.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the Ballon d’Or in 2018.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He led Croatia to the 2018 World Cup final.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "andres-iniesta",
+    "name": "Andrés Iniesta",
+    "shortName": "Iniesta",
+    "aliases": [
+      "Andres Iniesta"
+    ],
+    "acceptedAnswers": [
+      "andres iniesta",
+      "iniesta"
+    ],
+    "nationality": "Spain",
+    "nationalityCode": "ESP",
+    "flag": "🇪🇸",
+    "dateOfBirth": "1984-05-11",
+    "position": "Midfielder",
+    "secondaryPositions": [
+      "Attacking Midfielder"
+    ],
+    "currentClub": null,
+    "formerClubs": [
+      "FC Barcelona",
+      "Vissel Kobe",
+      "Emirates Club"
+    ],
+    "achievements": [
+      "FIFA World Cup 2010",
+      "Euro 2008 & 2012",
+      "4× Champions League"
+    ],
+    "biography": "Spanish midfield legend of Barcelona’s golden era, scorer of the 2010 World Cup final winner.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "world-cup",
+      "barcelona",
+      "legend"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Spain internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Midfielder.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He spent most of his career at FC Barcelona.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He scored the winning goal in the 2010 World Cup final.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won two European Championships with Spain.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "xavi",
+    "name": "Xavi",
+    "shortName": "Xavi",
+    "aliases": [
+      "Xavi Hernández",
+      "Xavi Hernandez"
+    ],
+    "acceptedAnswers": [
+      "xavi",
+      "xavi hernandez"
+    ],
+    "nationality": "Spain",
+    "nationalityCode": "ESP",
+    "flag": "🇪🇸",
+    "dateOfBirth": "1980-01-25",
+    "position": "Midfielder",
+    "secondaryPositions": [
+      "Central Midfielder"
+    ],
+    "currentClub": null,
+    "formerClubs": [
+      "FC Barcelona",
+      "Al Sadd"
+    ],
+    "achievements": [
+      "FIFA World Cup 2010",
+      "Euro 2008 & 2012",
+      "4× Champions League"
+    ],
+    "biography": "Spanish midfield general who defined Barcelona’s tiki-taka style, later their head coach.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "world-cup",
+      "barcelona",
+      "legend"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Spain internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Midfielder.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for FC Barcelona and finished his career at Al Sadd in Qatar.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the FIFA World Cup with Spain in 2010.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won the Champions League four times with Barcelona.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "ronaldinho",
+    "name": "Ronaldinho",
+    "shortName": "Ronaldinho",
+    "aliases": [
+      "Ronaldinho Gaúcho",
+      "Ronaldinho Gaucho"
+    ],
+    "acceptedAnswers": [
+      "ronaldinho",
+      "ronaldinho gaucho"
+    ],
+    "nationality": "Brazil",
+    "nationalityCode": "BRA",
+    "flag": "🇧🇷",
+    "dateOfBirth": "1980-03-21",
+    "position": "Forward",
+    "secondaryPositions": [
+      "Attacking Midfielder"
+    ],
+    "currentClub": null,
+    "formerClubs": [
+      "Grêmio",
+      "Paris Saint-Germain",
+      "FC Barcelona",
+      "AC Milan",
+      "Flamengo",
+      "Atlético Mineiro",
+      "Querétaro",
+      "Fluminense"
+    ],
+    "achievements": [
+      "Ballon d’Or 2005",
+      "Champions League 2006",
+      "FIFA World Cup 2002"
+    ],
+    "biography": "Brazilian magician famous for his smile, skill and the no-look pass. Ballon d’Or winner in 2005.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "world-cup",
+      "ballon-dor",
+      "barcelona",
+      "legend"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Brazil internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for FC Barcelona and AC Milan.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the Ballon d’Or in 2005.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won the Champions League with Barcelona in 2006.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "zinedine-zidane",
+    "name": "Zinedine Zidane",
+    "shortName": "Zidane",
+    "aliases": [
+      "Zizou",
+      "Zinedine Zidane"
+    ],
+    "acceptedAnswers": [
+      "zinedine zidane",
+      "zidane",
+      "zizou"
+    ],
+    "nationality": "France",
+    "nationalityCode": "FRA",
+    "flag": "🇫🇷",
+    "dateOfBirth": "1972-06-23",
+    "position": "Midfielder",
+    "secondaryPositions": [
+      "Attacking Midfielder"
+    ],
+    "currentClub": null,
+    "formerClubs": [
+      "AS Cannes",
+      "Bordeaux",
+      "Juventus",
+      "Real Madrid"
+    ],
+    "achievements": [
+      "FIFA World Cup 1998",
+      "Ballon d’Or 1998",
+      "Champions League 2002"
+    ],
+    "biography": "French playmaker of rare elegance, World Cup winner and scorer of the famous 2002 Champions League final volley.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "world-cup",
+      "ballon-dor",
+      "legend",
+      "real-madrid"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented France internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Midfielder.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Juventus and Real Madrid.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the FIFA World Cup with France in 1998.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He scored a famous volley in the 2002 Champions League final.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "pele",
+    "name": "Pelé",
+    "shortName": "Pelé",
+    "aliases": [
+      "Pele",
+      "Edson Arantes do Nascimento"
+    ],
+    "acceptedAnswers": [
+      "pele",
+      "edson arantes do nascimento"
+    ],
+    "nationality": "Brazil",
+    "nationalityCode": "BRA",
+    "flag": "🇧🇷",
+    "dateOfBirth": "1940-10-23",
+    "position": "Forward",
+    "secondaryPositions": [
+      "Attacking Midfielder"
+    ],
+    "currentClub": null,
+    "formerClubs": [
+      "Santos",
+      "New York Cosmos"
+    ],
+    "achievements": [
+      "3× FIFA World Cup",
+      "6× Brazilian league titles with Santos",
+      "2× Intercontinental Cup"
+    ],
+    "biography": "Brazilian forward widely considered the greatest of all time, the only player to win three World Cups.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "world-cup",
+      "legend",
+      "brazil"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Brazil internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played most of his career for Santos in Brazil.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won three FIFA World Cups with Brazil.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He is widely regarded as one of the greatest players of all time.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "diego-maradona",
+    "name": "Diego Maradona",
+    "shortName": "Maradona",
+    "aliases": [
+      "Diego Armando Maradona",
+      "El Diez"
+    ],
+    "acceptedAnswers": [
+      "diego maradona",
+      "maradona",
+      "diego armando maradona"
+    ],
+    "nationality": "Argentina",
+    "nationalityCode": "ARG",
+    "flag": "🇦🇷",
+    "dateOfBirth": "1960-10-30",
+    "position": "Forward",
+    "secondaryPositions": [
+      "Attacking Midfielder"
+    ],
+    "currentClub": null,
+    "formerClubs": [
+      "Argentinos Juniors",
+      "Boca Juniors",
+      "FC Barcelona",
+      "Napoli",
+      "Sevilla"
+    ],
+    "achievements": [
+      "FIFA World Cup 1986",
+      "2× Serie A with Napoli",
+      "UEFA Cup 1989"
+    ],
+    "biography": "Argentine icon who single-handedly won the 1986 World Cup and transformed Napoli into champions.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "world-cup",
+      "legend",
+      "napoli"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Argentina internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for FC Barcelona and Napoli.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the FIFA World Cup with Argentina in 1986.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He scored the famous “Hand of God” goal at the 1986 World Cup.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "johan-cruyff",
+    "name": "Johan Cruyff",
+    "shortName": "Cruyff",
+    "aliases": [
+      "Johan Cruijff"
+    ],
+    "acceptedAnswers": [
+      "johan cruyff",
+      "cruyff",
+      "johan cruijff"
+    ],
+    "nationality": "Netherlands",
+    "nationalityCode": "NED",
+    "flag": "🇳🇱",
+    "dateOfBirth": "1947-04-25",
+    "position": "Forward",
+    "secondaryPositions": [
+      "Attacking Midfielder"
+    ],
+    "currentClub": null,
+    "formerClubs": [
+      "Ajax",
+      "FC Barcelona",
+      "LA Aztecs",
+      "Washington Diplomats",
+      "Feyenoord"
+    ],
+    "achievements": [
+      "3× Ballon d’Or",
+      "3× European Cup with Ajax",
+      "European Championship 1988"
+    ],
+    "biography": "Dutch legend who revolutionised football as a player and coach, the face of Total Football.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "ballon-dor",
+      "legend",
+      "ajax",
+      "barcelona"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented the Netherlands internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Ajax and FC Barcelona.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the Ballon d’Or three times.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He is credited with popularising “Total Football”.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "ronaldo-nazario",
+    "name": "Ronaldo Nazário",
+    "shortName": "Ronaldo",
+    "aliases": [
+      "R9",
+      "Ronaldo Nazário",
+      "Ronaldo Nazario",
+      "O Fenômeno"
+    ],
+    "acceptedAnswers": [
+      "ronaldo nazario",
+      "r9",
+      "ronaldo nazário"
+    ],
+    "nationality": "Brazil",
+    "nationalityCode": "BRA",
+    "flag": "🇧🇷",
+    "dateOfBirth": "1976-10-18",
+    "position": "Forward",
+    "secondaryPositions": [],
+    "currentClub": null,
+    "formerClubs": [
+      "Cruzeiro",
+      "PSV Eindhoven",
+      "FC Barcelona",
+      "Inter",
+      "Real Madrid",
+      "AC Milan",
+      "Corinthians"
+    ],
+    "achievements": [
+      "2× FIFA World Cup",
+      "2× Ballon d’Or",
+      "World Cup Golden Boot 2002"
+    ],
+    "biography": "Brazilian striker “O Fenômeno”, twice World Cup winner and twice Ballon d’Or winner.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "world-cup",
+      "ballon-dor",
+      "legend",
+      "brazil"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Brazil internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for FC Barcelona, Inter and Real Madrid.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won two FIFA World Cups with Brazil.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won the Ballon d’Or twice and was nicknamed “R9”.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "paolo-maldini",
+    "name": "Paolo Maldini",
+    "shortName": "Maldini",
+    "aliases": [
+      "Paolo Maldini"
+    ],
+    "acceptedAnswers": [
+      "paolo maldini",
+      "maldini"
+    ],
+    "nationality": "Italy",
+    "nationalityCode": "ITA",
+    "flag": "🇮🇹",
+    "dateOfBirth": "1968-06-25",
+    "position": "Defender",
+    "secondaryPositions": [
+      "Left-Back",
+      "Centre-Back"
+    ],
+    "currentClub": null,
+    "formerClubs": [
+      "AC Milan"
+    ],
+    "achievements": [
+      "5× Champions League",
+      "7× Serie A",
+      "902 appearances for AC Milan"
+    ],
+    "biography": "Italian defensive icon who spent 25 seasons at AC Milan and won five Champions Leagues.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "legend",
+      "ac-milan",
+      "defender"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Italy internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Defender.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He spent his entire career at AC Milan.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won five Champions League titles with AC Milan.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He made 902 appearances for AC Milan.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "gianluigi-buffon",
+    "name": "Gianluigi Buffon",
+    "shortName": "Buffon",
+    "aliases": [
+      "Gigi Buffon"
+    ],
+    "acceptedAnswers": [
+      "gianluigi buffon",
+      "buffon",
+      "gigi buffon"
+    ],
+    "nationality": "Italy",
+    "nationalityCode": "ITA",
+    "flag": "🇮🇹",
+    "dateOfBirth": "1978-01-28",
+    "position": "Goalkeeper",
+    "secondaryPositions": [],
+    "currentClub": null,
+    "formerClubs": [
+      "Parma",
+      "Juventus"
+    ],
+    "achievements": [
+      "FIFA World Cup 2006",
+      "10× Serie A",
+      "Italy’s most-capped player (176 caps)"
+    ],
+    "biography": "Italian goalkeeping legend and World Cup winner, one of the greatest shot-stoppers ever.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "world-cup",
+      "legend",
+      "goalkeeper",
+      "juventus"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Italy internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Goalkeeper.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Parma and Juventus.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the FIFA World Cup with Italy in 2006.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He is Italy’s most-capped player with 176 caps.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "iker-casillas",
+    "name": "Iker Casillas",
+    "shortName": "Casillas",
+    "aliases": [
+      "San Iker"
+    ],
+    "acceptedAnswers": [
+      "iker casillas",
+      "casillas",
+      "san iker"
+    ],
+    "nationality": "Spain",
+    "nationalityCode": "ESP",
+    "flag": "🇪🇸",
+    "dateOfBirth": "1981-05-20",
+    "position": "Goalkeeper",
+    "secondaryPositions": [],
+    "currentClub": null,
+    "formerClubs": [
+      "Real Madrid",
+      "FC Porto"
+    ],
+    "achievements": [
+      "FIFA World Cup 2010",
+      "Euro 2008 & 2012",
+      "3× Champions League"
+    ],
+    "biography": "Spanish goalkeeper who captained his country to World Cup and European Championship glory.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "world-cup",
+      "legend",
+      "goalkeeper",
+      "real-madrid"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Spain internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Goalkeeper.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Real Madrid and FC Porto.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He captained Spain to victory at the 2010 World Cup.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won the Champions League three times with Real Madrid.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "sergio-ramos",
+    "name": "Sergio Ramos",
+    "shortName": "Ramos",
+    "aliases": [
+      "Sergio Ramos García"
+    ],
+    "acceptedAnswers": [
+      "sergio ramos",
+      "ramos"
+    ],
+    "nationality": "Spain",
+    "nationalityCode": "ESP",
+    "flag": "🇪🇸",
+    "dateOfBirth": "1986-03-30",
+    "position": "Defender",
+    "secondaryPositions": [
+      "Right-Back"
+    ],
+    "currentClub": "Monterrey",
+    "formerClubs": [
+      "Sevilla",
+      "Real Madrid",
+      "Paris Saint-Germain"
+    ],
+    "achievements": [
+      "FIFA World Cup 2010",
+      "Euro 2008 & 2012",
+      "4× Champions League"
+    ],
+    "biography": "Spanish defensive great and Real Madrid captain, famous for his late Champions League final header in 2014.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "world-cup",
+      "real-madrid",
+      "defender"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents Spain internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Defender.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Real Madrid and Paris Saint-Germain before joining Monterrey.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the FIFA World Cup with Spain in 2010.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won four Champions League titles with Real Madrid.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "virgil-van-dijk",
+    "name": "Virgil van Dijk",
+    "shortName": "Van Dijk",
+    "aliases": [
+      "Virgil van Dijk"
+    ],
+    "acceptedAnswers": [
+      "virgil van dijk",
+      "van dijk"
+    ],
+    "nationality": "Netherlands",
+    "nationalityCode": "NED",
+    "flag": "🇳🇱",
+    "dateOfBirth": "1991-07-08",
+    "position": "Defender",
+    "secondaryPositions": [
+      "Centre-Back"
+    ],
+    "currentClub": "Liverpool",
+    "formerClubs": [
+      "FC Groningen",
+      "Celtic",
+      "Southampton"
+    ],
+    "achievements": [
+      "Champions League 2019",
+      "PFA Players’ Player of the Year 2019",
+      "2× Premier League title"
+    ],
+    "biography": "Dutch centre-back and Liverpool captain, widely regarded as the best defender of his generation.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "liverpool",
+      "premier-league",
+      "defender"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents the Netherlands internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Defender.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He has played for Liverpool since 2018.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the Champions League with Liverpool in 2019.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He was named PFA Players’ Player of the Year in 2019.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "robert-lewandowski",
+    "name": "Robert Lewandowski",
+    "shortName": "Lewandowski",
+    "aliases": [
+      "Lewy"
+    ],
+    "acceptedAnswers": [
+      "robert lewandowski",
+      "lewandowski",
+      "lewy"
+    ],
+    "nationality": "Poland",
+    "nationalityCode": "POL",
+    "flag": "🇵🇱",
+    "dateOfBirth": "1988-08-21",
+    "position": "Forward",
+    "secondaryPositions": [],
+    "currentClub": "FC Barcelona",
+    "formerClubs": [
+      "Lech Poznań",
+      "Borussia Dortmund",
+      "Bayern Munich"
+    ],
+    "achievements": [
+      "Champions League 2020",
+      "Bundesliga top scorer 7×",
+      "FIFA Best Player 2020 & 2021"
+    ],
+    "biography": "Polish striker and one of the most clinical finishers ever, Bundesliga record-breaker.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "bayern",
+      "barcelona",
+      "striker"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents Poland internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Borussia Dortmund and Bayern Munich before joining Barcelona.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He scored five goals in nine minutes for Bayern Munich in 2015.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He is the Bundesliga’s all-time top foreign scorer.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "karim-benzema",
+    "name": "Karim Benzema",
+    "shortName": "Benzema",
+    "aliases": [
+      "KB9"
+    ],
+    "acceptedAnswers": [
+      "karim benzema",
+      "benzema",
+      "kb9"
+    ],
+    "nationality": "France",
+    "nationalityCode": "FRA",
+    "flag": "🇫🇷",
+    "dateOfBirth": "1987-12-19",
+    "position": "Forward",
+    "secondaryPositions": [],
+    "currentClub": "Al-Ittihad",
+    "formerClubs": [
+      "Olympique Lyonnais",
+      "Real Madrid"
+    ],
+    "achievements": [
+      "Ballon d’Or 2022",
+      "5× Champions League",
+      "FIFA World Cup 2018"
+    ],
+    "biography": "French striker who became Real Madrid’s main man and won the Ballon d’Or in 2022.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "ballon-dor",
+      "real-madrid",
+      "striker"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents France internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Real Madrid and Olympique Lyonnais before joining Al-Ittihad.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the Ballon d’Or in 2022.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won five Champions League titles with Real Madrid.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "thierry-henry",
+    "name": "Thierry Henry",
+    "shortName": "Henry",
+    "aliases": [
+      "Titi"
+    ],
+    "acceptedAnswers": [
+      "thierry henry",
+      "henry",
+      "titi"
+    ],
+    "nationality": "France",
+    "nationalityCode": "FRA",
+    "flag": "🇫🇷",
+    "dateOfBirth": "1977-08-17",
+    "position": "Forward",
+    "secondaryPositions": [
+      "Left Winger"
+    ],
+    "currentClub": null,
+    "formerClubs": [
+      "AS Monaco",
+      "Juventus",
+      "Arsenal",
+      "FC Barcelona",
+      "New York Red Bulls"
+    ],
+    "achievements": [
+      "FIFA World Cup 1998",
+      "Euro 2000",
+      "Champions League 2009",
+      "Arsenal’s all-time top scorer"
+    ],
+    "biography": "French forward and Arsenal legend, World Cup winner and one of the Premier League’s greatest ever.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "world-cup",
+      "arsenal",
+      "legend",
+      "barcelona"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented France internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Arsenal and FC Barcelona.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the FIFA World Cup with France in 1998.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He is Arsenal’s all-time top scorer.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "david-beckham",
+    "name": "David Beckham",
+    "shortName": "Beckham",
+    "aliases": [
+      "Becks"
+    ],
+    "acceptedAnswers": [
+      "david beckham",
+      "beckham"
+    ],
+    "nationality": "England",
+    "nationalityCode": "ENG",
+    "flag": "🏴󐁧󐁢󐁥󐁮󐁧󐁿",
+    "dateOfBirth": "1975-05-02",
+    "position": "Midfielder",
+    "secondaryPositions": [
+      "Right Winger"
+    ],
+    "currentClub": null,
+    "formerClubs": [
+      "Manchester United",
+      "Preston North End",
+      "Real Madrid",
+      "AC Milan",
+      "LA Galaxy",
+      "Paris Saint-Germain"
+    ],
+    "achievements": [
+      "Champions League 1999",
+      "6× Premier League title",
+      "FA Cup 1999"
+    ],
+    "biography": "English midfielder famous for his crossing and free kicks, star of Manchester United’s 1999 treble.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "man-utd",
+      "real-madrid",
+      "legend"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented England internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Midfielder.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Manchester United and Real Madrid.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the Champions League with Manchester United in 1999.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He scored a famous halfway-line goal for Manchester United in 1996.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "son-heung-min",
+    "name": "Son Heung-min",
+    "shortName": "Son",
+    "aliases": [
+      "Sonny",
+      "Heung-min Son"
+    ],
+    "acceptedAnswers": [
+      "son heung-min",
+      "son",
+      "sonny",
+      "heung-min son"
+    ],
+    "nationality": "South Korea",
+    "nationalityCode": "KOR",
+    "flag": "🇰🇷",
+    "dateOfBirth": "1992-07-08",
+    "position": "Forward",
+    "secondaryPositions": [
+      "Left Winger"
+    ],
+    "currentClub": "LAFC",
+    "formerClubs": [
+      "Hamburger SV",
+      "Bayer Leverkusen",
+      "Tottenham Hotspur"
+    ],
+    "achievements": [
+      "Premier League Golden Boot 2022",
+      "Europa League 2025",
+      "Asian Games gold 2018"
+    ],
+    "biography": "South Korean forward and Tottenham captain, one of the Premier League’s most lethal finishers.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "tottenham",
+      "premier-league",
+      "asia"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents South Korea internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Tottenham Hotspur before joining LAFC.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the Premier League Golden Boot in 2022.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He captained Tottenham Hotspur.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "sadio-mane",
+    "name": "Sadio Mané",
+    "shortName": "Mané",
+    "aliases": [
+      "Sadio Mane"
+    ],
+    "acceptedAnswers": [
+      "sadio mane",
+      "mane"
+    ],
+    "nationality": "Senegal",
+    "nationalityCode": "SEN",
+    "flag": "🇸🇳",
+    "dateOfBirth": "1992-04-10",
+    "position": "Forward",
+    "secondaryPositions": [
+      "Left Winger"
+    ],
+    "currentClub": "Al-Nassr",
+    "formerClubs": [
+      "FC Metz",
+      "RB Salzburg",
+      "Southampton",
+      "Liverpool",
+      "Bayern Munich"
+    ],
+    "achievements": [
+      "Champions League 2019",
+      "Africa Cup of Nations 2022",
+      "Ballon d’Or runner-up 2022"
+    ],
+    "biography": "Senegalese forward who starred for Liverpool before moving to Bayern Munich and Al-Nassr.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "liverpool",
+      "africa",
+      "bayern"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents Senegal internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Liverpool and Bayern Munich before joining Al-Nassr.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the Champions League with Liverpool in 2019.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won the Africa Cup of Nations with Senegal in 2022.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "riyad-mahrez",
+    "name": "Riyad Mahrez",
+    "shortName": "Mahrez",
+    "aliases": [
+      "Riyad Mahrez"
+    ],
+    "acceptedAnswers": [
+      "riyad mahrez",
+      "mahrez"
+    ],
+    "nationality": "Algeria",
+    "nationalityCode": "ALG",
+    "flag": "🇩🇿",
+    "dateOfBirth": "1991-02-21",
+    "position": "Forward",
+    "secondaryPositions": [
+      "Right Winger"
+    ],
+    "currentClub": "Al-Ahli",
+    "formerClubs": [
+      "Leicester City",
+      "Manchester City"
+    ],
+    "achievements": [
+      "Premier League 2016 (Leicester)",
+      "PFA Players’ Player of the Year 2016",
+      "Africa Cup of Nations 2019",
+      "Champions League 2023"
+    ],
+    "biography": "Algerian winger famous for his dazzling dribbling, hero of Leicester’s 2016 title.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "leicester",
+      "man-city",
+      "africa"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents Algeria internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Leicester City and Manchester City before joining Al-Ahli.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the Premier League with Leicester City in 2016.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He was named PFA Players’ Player of the Year in 2016.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "achraf-hakimi",
+    "name": "Achraf Hakimi",
+    "shortName": "Hakimi",
+    "aliases": [
+      "Achraf Hakimi"
+    ],
+    "acceptedAnswers": [
+      "achraf hakimi",
+      "hakimi"
+    ],
+    "nationality": "Morocco",
+    "nationalityCode": "MAR",
+    "flag": "🇲🇦",
+    "dateOfBirth": "1998-11-04",
+    "position": "Defender",
+    "secondaryPositions": [
+      "Right-Back"
+    ],
+    "currentClub": "Paris Saint-Germain",
+    "formerClubs": [
+      "Real Madrid",
+      "Borussia Dortmund",
+      "Inter"
+    ],
+    "achievements": [
+      "Champions League 2025",
+      "Serie A 2021 (Inter)",
+      "Ligue 1 titles with PSG"
+    ],
+    "biography": "Moroccan right-back famed for his blistering pace and attacking runs.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "psg",
+      "inter",
+      "africa",
+      "defender"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents Morocco internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Defender.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He plays for Paris Saint-Germain after spells at Inter and Real Madrid.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the Champions League with Paris Saint-Germain in 2025.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He is known as one of the fastest right-backs in world football.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "harry-kane",
+    "name": "Harry Kane",
+    "shortName": "Kane",
+    "aliases": [
+      "Harry Edward Kane"
+    ],
+    "acceptedAnswers": [
+      "harry kane",
+      "kane"
+    ],
+    "nationality": "England",
+    "nationalityCode": "ENG",
+    "flag": "🏴󐁧󐁢󐁥󐁮󐁧󐁿",
+    "dateOfBirth": "1993-07-28",
+    "position": "Forward",
+    "secondaryPositions": [],
+    "currentClub": "Bayern Munich",
+    "formerClubs": [
+      "Leyton Orient",
+      "Millwall",
+      "Norwich City",
+      "Leicester City",
+      "Tottenham Hotspur"
+    ],
+    "achievements": [
+      "England’s all-time top scorer",
+      "3× Premier League Golden Boot",
+      "Bundesliga Golden Boot 2024"
+    ],
+    "biography": "England captain and record scorer, a complete striker who also creates for others.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "tottenham",
+      "bayern",
+      "striker",
+      "england"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents England internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Tottenham Hotspur before joining Bayern Munich.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He is England’s all-time top scorer.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He has won the Premier League Golden Boot three times.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "bukayo-saka",
+    "name": "Bukayo Saka",
+    "shortName": "Saka",
+    "aliases": [
+      "Starboy"
+    ],
+    "acceptedAnswers": [
+      "bukayo saka",
+      "saka",
+      "starboy"
+    ],
+    "nationality": "England",
+    "nationalityCode": "ENG",
+    "flag": "🏴󐁧󐁢󐁥󐁮󐁧󐁿",
+    "dateOfBirth": "2001-09-05",
+    "position": "Forward",
+    "secondaryPositions": [
+      "Right Winger"
+    ],
+    "currentClub": "Arsenal",
+    "formerClubs": [],
+    "achievements": [
+      "PFA Young Player of the Year 2023",
+      "FA Cup 2020",
+      "Euro 2024 finalist"
+    ],
+    "biography": "Arsenal academy graduate and England winger, known for his composure and two-footed dribbling.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "arsenal",
+      "premier-league",
+      "england"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents England internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He has played for Arsenal throughout his career.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He was named PFA Young Player of the Year in 2023.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He helped England reach the Euro 2024 final.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "jude-bellingham",
+    "name": "Jude Bellingham",
+    "shortName": "Bellingham",
+    "aliases": [
+      "Jude Bellingham"
+    ],
+    "acceptedAnswers": [
+      "jude bellingham",
+      "bellingham"
+    ],
+    "nationality": "England",
+    "nationalityCode": "ENG",
+    "flag": "🏴󐁧󐁢󐁥󐁮󐁧󐁿",
+    "dateOfBirth": "2003-06-29",
+    "position": "Midfielder",
+    "secondaryPositions": [
+      "Attacking Midfielder"
+    ],
+    "currentClub": "Real Madrid",
+    "formerClubs": [
+      "Birmingham City",
+      "Borussia Dortmund"
+    ],
+    "achievements": [
+      "Champions League 2024",
+      "Golden Boy 2023",
+      "La Liga Player of the Season 2024"
+    ],
+    "biography": "English midfielder who became a star at Real Madrid, winning the Champions League in his debut season.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "real-madrid",
+      "dortmund",
+      "england"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents England internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Midfielder.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Borussia Dortmund before joining Real Madrid.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the Champions League with Real Madrid in 2024.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won the Golden Boy award in 2023.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "phil-foden",
+    "name": "Phil Foden",
+    "shortName": "Foden",
+    "aliases": [
+      "Phil Foden"
+    ],
+    "acceptedAnswers": [
+      "phil foden",
+      "foden"
+    ],
+    "nationality": "England",
+    "nationalityCode": "ENG",
+    "flag": "🏴󐁧󐁢󐁥󐁮󐁧󐁿",
+    "dateOfBirth": "2000-05-28",
+    "position": "Midfielder",
+    "secondaryPositions": [
+      "Left Winger"
+    ],
+    "currentClub": "Manchester City",
+    "formerClubs": [],
+    "achievements": [
+      "PFA Players’ Player of the Year 2024",
+      "Treble 2023",
+      "Champions League 2023"
+    ],
+    "biography": "Manchester City academy product and England playmaker, voted the best player of the 2023–24 season.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "man-city",
+      "premier-league",
+      "england"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents England internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Midfielder.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He has played for Manchester City throughout his career.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He was named PFA Players’ Player of the Year in 2024.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won the treble with Manchester City in 2023.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "rodri",
+    "name": "Rodri",
+    "shortName": "Rodri",
+    "aliases": [
+      "Rodrigo Hernández",
+      "Rodrigo Hernandez Cascante"
+    ],
+    "acceptedAnswers": [
+      "rodri",
+      "rodrigo hernandez",
+      "rodrigo hernandez cascante"
+    ],
+    "nationality": "Spain",
+    "nationalityCode": "ESP",
+    "flag": "🇪🇸",
+    "dateOfBirth": "1996-06-22",
+    "position": "Midfielder",
+    "secondaryPositions": [
+      "Defensive Midfielder"
+    ],
+    "currentClub": "Manchester City",
+    "formerClubs": [
+      "Villarreal",
+      "Atlético Madrid"
+    ],
+    "achievements": [
+      "Ballon d’Or 2024",
+      "Champions League 2023",
+      "Euro 2024"
+    ],
+    "biography": "Spanish defensive midfielder and Ballon d’Or winner, the metronome of Manchester City.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "ballon-dor",
+      "man-city",
+      "midfielder"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents Spain internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Midfielder.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He plays for Manchester City after spells at Atlético Madrid and Villarreal.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the Ballon d’Or in 2024.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He scored the winning goal in the 2023 Champions League final.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "lamine-yamal",
+    "name": "Lamine Yamal",
+    "shortName": "Lamine Yamal",
+    "aliases": [
+      "Lamine Yamal Nasraoui Ebana"
+    ],
+    "acceptedAnswers": [
+      "lamine yamal",
+      "lamine yamal nasraoui ebana"
+    ],
+    "nationality": "Spain",
+    "nationalityCode": "ESP",
+    "flag": "🇪🇸",
+    "dateOfBirth": "2007-07-13",
+    "position": "Forward",
+    "secondaryPositions": [
+      "Right Winger"
+    ],
+    "currentClub": "FC Barcelona",
+    "formerClubs": [],
+    "achievements": [
+      "Euro 2024",
+      "Golden Boy 2024",
+      "La Liga titles with Barcelona"
+    ],
+    "biography": "Barcelona teenage sensation who starred for Spain at Euro 2024.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "barcelona",
+      "spain",
+      "wonderkid"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents Spain internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He has played for FC Barcelona throughout his career.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won Euro 2024 with Spain.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won the Golden Boy award in 2024.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "vinicius-junior",
+    "name": "Vinícius Júnior",
+    "shortName": "Vinícius Júnior",
+    "aliases": [
+      "Vinicius Junior",
+      "Vini Jr"
+    ],
+    "acceptedAnswers": [
+      "vinicius junior",
+      "vini jr",
+      "vinicius"
+    ],
+    "nationality": "Brazil",
+    "nationalityCode": "BRA",
+    "flag": "🇧🇷",
+    "dateOfBirth": "2000-07-12",
+    "position": "Forward",
+    "secondaryPositions": [
+      "Left Winger"
+    ],
+    "currentClub": "Real Madrid",
+    "formerClubs": [
+      "Flamengo"
+    ],
+    "achievements": [
+      "2× Champions League",
+      "Champions League final winning goal 2022",
+      "La Liga titles"
+    ],
+    "biography": "Brazilian winger famous for his pace and dribbling, hero of Real Madrid’s 2022 Champions League final.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "real-madrid",
+      "brazil",
+      "wonderkid"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents Brazil internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He plays for Real Madrid after starting his career at Flamengo.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He scored the winning goal in the 2022 Champions League final.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He has won two Champions League titles with Real Madrid.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "rodrygo",
+    "name": "Rodrygo",
+    "shortName": "Rodrygo",
+    "aliases": [
+      "Rodrygo Silva de Goes"
+    ],
+    "acceptedAnswers": [
+      "rodrygo",
+      "rodrygo silva de goes"
+    ],
+    "nationality": "Brazil",
+    "nationalityCode": "BRA",
+    "flag": "🇧🇷",
+    "dateOfBirth": "2001-01-09",
+    "position": "Forward",
+    "secondaryPositions": [
+      "Right Winger"
+    ],
+    "currentClub": "Real Madrid",
+    "formerClubs": [
+      "Santos"
+    ],
+    "achievements": [
+      "2× Champions League",
+      "La Liga titles",
+      "FIFA Club World Cup 2022"
+    ],
+    "biography": "Brazilian forward who has won two Champions Leagues with Real Madrid.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "real-madrid",
+      "brazil"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents Brazil internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He plays for Real Madrid after starting his career at Santos.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He has won two Champions League titles with Real Madrid.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He is a Brazilian international forward.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "lautaro-martinez",
+    "name": "Lautaro Martínez",
+    "shortName": "Lautaro Martínez",
+    "aliases": [
+      "Lautaro Martinez",
+      "El Toro"
+    ],
+    "acceptedAnswers": [
+      "lautaro martinez",
+      "lautaro",
+      "el toro"
+    ],
+    "nationality": "Argentina",
+    "nationalityCode": "ARG",
+    "flag": "🇦🇷",
+    "dateOfBirth": "1997-08-22",
+    "position": "Forward",
+    "secondaryPositions": [],
+    "currentClub": "Inter",
+    "formerClubs": [
+      "Racing Club"
+    ],
+    "achievements": [
+      "FIFA World Cup 2022",
+      "Copa América 2024",
+      "Serie A top scorer 2024",
+      "2× Serie A"
+    ],
+    "biography": "Argentine striker and Inter captain, World Cup winner and Serie A top scorer.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "world-cup",
+      "inter",
+      "striker"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents Argentina internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He plays for Inter after starting his career at Racing Club.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the Copa América with Argentina in 2024.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He finished as Serie A’s top scorer in 2023–24.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "julian-alvarez",
+    "name": "Julián Álvarez",
+    "shortName": "Julián Álvarez",
+    "aliases": [
+      "Julian Alvarez",
+      "La Araña"
+    ],
+    "acceptedAnswers": [
+      "julian alvarez",
+      "julian alvarez"
+    ],
+    "nationality": "Argentina",
+    "nationalityCode": "ARG",
+    "flag": "🇦🇷",
+    "dateOfBirth": "2000-01-31",
+    "position": "Forward",
+    "secondaryPositions": [
+      "Attacking Midfielder"
+    ],
+    "currentClub": "Atlético Madrid",
+    "formerClubs": [
+      "River Plate",
+      "Manchester City"
+    ],
+    "achievements": [
+      "FIFA World Cup 2022",
+      "Treble 2023",
+      "Copa América 2024"
+    ],
+    "biography": "Argentine forward who won the World Cup and the treble in back-to-back years.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "world-cup",
+      "man-city",
+      "atletico"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents Argentina internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Manchester City before joining Atlético Madrid.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the FIFA World Cup with Argentina in 2022.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won the treble with Manchester City in 2023.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "angel-di-maria",
+    "name": "Ángel Di María",
+    "shortName": "Di María",
+    "aliases": [
+      "Angel Di Maria",
+      "El Fideo"
+    ],
+    "acceptedAnswers": [
+      "angel di maria",
+      "di maria",
+      "el fideo"
+    ],
+    "nationality": "Argentina",
+    "nationalityCode": "ARG",
+    "flag": "🇦🇷",
+    "dateOfBirth": "1988-02-14",
+    "position": "Midfielder",
+    "secondaryPositions": [
+      "Right Winger"
+    ],
+    "currentClub": "Rosario Central",
+    "formerClubs": [
+      "Benfica",
+      "Real Madrid",
+      "Manchester United",
+      "Paris Saint-Germain",
+      "Juventus"
+    ],
+    "achievements": [
+      "FIFA World Cup 2022",
+      "Copa América 2021 & 2024",
+      "Champions League 2014",
+      "Olympic gold 2008"
+    ],
+    "biography": "Argentine winger with a glittering career across Europe’s biggest clubs and a World Cup winner.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "world-cup",
+      "real-madrid",
+      "psg"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents Argentina internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Midfielder.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Real Madrid, Manchester United and Paris Saint-Germain before returning to Rosario Central.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the FIFA World Cup with Argentina in 2022.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He scored the winning goal in the 2021 Copa América final.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "james-rodriguez",
+    "name": "James Rodríguez",
+    "shortName": "James Rodríguez",
+    "aliases": [
+      "James Rodriguez",
+      "James"
+    ],
+    "acceptedAnswers": [
+      "james rodriguez",
+      "james"
+    ],
+    "nationality": "Colombia",
+    "nationalityCode": "COL",
+    "flag": "🇨🇴",
+    "dateOfBirth": "1991-07-12",
+    "position": "Midfielder",
+    "secondaryPositions": [
+      "Attacking Midfielder"
+    ],
+    "currentClub": "Club León",
+    "formerClubs": [
+      "Envigado",
+      "FC Porto",
+      "AS Monaco",
+      "Real Madrid",
+      "Bayern Munich",
+      "Everton",
+      "Al-Rayyan",
+      "Olympiacos",
+      "São Paulo",
+      "Rayo Vallecano"
+    ],
+    "achievements": [
+      "World Cup Golden Boot 2014",
+      "Champions League 2016",
+      "Copa América runner-up 2024"
+    ],
+    "biography": "Colombian playmaker who lit up the 2014 World Cup with the Golden Boot and a famous volley.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "real-madrid",
+      "world-cup",
+      "colombia"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents Colombia internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Midfielder.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Real Madrid, Bayern Munich and Everton.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the Golden Boot at the 2014 World Cup.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He scored a famous volley against Uruguay at the 2014 World Cup.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "radamel-falcao",
+    "name": "Radamel Falcao",
+    "shortName": "Falcao",
+    "aliases": [
+      "Radamel Falcao García",
+      "El Tigre"
+    ],
+    "acceptedAnswers": [
+      "radamel falcao",
+      "falcao",
+      "el tigre"
+    ],
+    "nationality": "Colombia",
+    "nationalityCode": "COL",
+    "flag": "🇨🇴",
+    "dateOfBirth": "1986-02-10",
+    "position": "Forward",
+    "secondaryPositions": [],
+    "currentClub": "Millonarios",
+    "formerClubs": [
+      "River Plate",
+      "FC Porto",
+      "Atlético Madrid",
+      "AS Monaco",
+      "Manchester United",
+      "Chelsea",
+      "Galatasaray",
+      "Rayo Vallecano"
+    ],
+    "achievements": [
+      "2× Europa League winner",
+      "300+ career goals",
+      "Europa League top scorer 2011 & 2012"
+    ],
+    "biography": "Colombian striker “El Tigre”, one of the most feared finishers of his generation.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "atletico",
+      "porto",
+      "striker",
+      "colombia"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents Colombia internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for FC Porto, Atlético Madrid and Monaco.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He is one of the most prolific goalscorers of his generation with over 300 career goals.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won the Europa League with Porto and Atlético Madrid.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "victor-osimhen",
+    "name": "Victor Osimhen",
+    "shortName": "Osimhen",
+    "aliases": [
+      "Victor James Osimhen"
+    ],
+    "acceptedAnswers": [
+      "victor osimhen",
+      "osimhen"
+    ],
+    "nationality": "Nigeria",
+    "nationalityCode": "NGA",
+    "flag": "🇳🇬",
+    "dateOfBirth": "1998-12-27",
+    "position": "Forward",
+    "secondaryPositions": [],
+    "currentClub": "Galatasaray",
+    "formerClubs": [
+      "VfL Wolfsburg",
+      "Sporting Charleroi",
+      "Lille",
+      "Napoli"
+    ],
+    "achievements": [
+      "Serie A top scorer 2023",
+      "Scudetto 2023 (Napoli)",
+      "Turkish Süper Lig 2025"
+    ],
+    "biography": "Nigerian striker who fired Napoli to the Scudetto and finished as Serie A top scorer.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "napoli",
+      "africa",
+      "striker"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents Nigeria internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Napoli before joining Galatasaray.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He finished as Serie A’s top scorer in 2022–23.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He helped Napoli win the Scudetto in 2023.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "samuel-etoo",
+    "name": "Samuel Eto’o",
+    "shortName": "Eto’o",
+    "aliases": [
+      "Samuel Eto'o Fils",
+      "Samuel Etoo"
+    ],
+    "acceptedAnswers": [
+      "samuel etoo",
+      "etoo"
+    ],
+    "nationality": "Cameroon",
+    "nationalityCode": "CMR",
+    "flag": "🇨🇲",
+    "dateOfBirth": "1981-10-10",
+    "position": "Forward",
+    "secondaryPositions": [],
+    "currentClub": null,
+    "formerClubs": [
+      "Real Madrid",
+      "Espanyol",
+      "Mallorca",
+      "FC Barcelona",
+      "Inter",
+      "Anzhi Makhachkala",
+      "Chelsea",
+      "Everton",
+      "Antalyaspor",
+      "Konyaspor",
+      "Qatar SC"
+    ],
+    "achievements": [
+      "2× Champions League (Barcelona & Inter)",
+      "2× Africa Cup of Nations",
+      "Ballon d’Or podium 2005"
+    ],
+    "biography": "Cameroon striker who won the Champions League with two different clubs in consecutive years.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "barcelona",
+      "inter",
+      "africa",
+      "legend"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Cameroon internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for FC Barcelona and Inter.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the Champions League with two different clubs.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won the Africa Cup of Nations twice with Cameroon.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "didier-drogba",
+    "name": "Didier Drogba",
+    "shortName": "Drogba",
+    "aliases": [
+      "Didier Yves Drogba Tébily"
+    ],
+    "acceptedAnswers": [
+      "didier drogba",
+      "drogba"
+    ],
+    "nationality": "Ivory Coast",
+    "nationalityCode": "CIV",
+    "flag": "🇨🇮",
+    "dateOfBirth": "1978-03-11",
+    "position": "Forward",
+    "secondaryPositions": [],
+    "currentClub": null,
+    "formerClubs": [
+      "Le Mans",
+      "Guingamp",
+      "Olympique de Marseille",
+      "Chelsea",
+      "Shanghai Shenhua",
+      "Galatasaray",
+      "Montreal Impact",
+      "Phoenix Rising"
+    ],
+    "achievements": [
+      "Champions League 2012",
+      "4× Premier League title",
+      "2× Premier League Golden Boot"
+    ],
+    "biography": "Ivorian striker and Chelsea legend, scorer of the winning penalty in the 2012 Champions League final.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "chelsea",
+      "africa",
+      "striker"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Ivory Coast internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Chelsea and Olympique de Marseille.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the Champions League with Chelsea in 2012.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won four Premier League titles with Chelsea.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "george-weah",
+    "name": "George Weah",
+    "shortName": "Weah",
+    "aliases": [
+      "George Tawlon Manneh Oppong Weah"
+    ],
+    "acceptedAnswers": [
+      "george weah",
+      "weah"
+    ],
+    "nationality": "Liberia",
+    "nationalityCode": "LBR",
+    "flag": "🇱🇷",
+    "dateOfBirth": "1966-10-01",
+    "position": "Forward",
+    "secondaryPositions": [],
+    "currentClub": null,
+    "formerClubs": [
+      "AS Monaco",
+      "Paris Saint-Germain",
+      "AC Milan",
+      "Chelsea",
+      "Manchester City",
+      "Al-Jazira"
+    ],
+    "achievements": [
+      "Ballon d’Or 1995",
+      "Champions League 1995 (PSG)",
+      "Serie A 1996 (AC Milan)"
+    ],
+    "biography": "Liberian striker and the only African winner of the Ballon d’Or, later President of Liberia.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "expert",
+    "tags": [
+      "ballon-dor",
+      "ac-milan",
+      "africa",
+      "legend"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Liberia internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for AC Milan and Paris Saint-Germain.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the Ballon d’Or in 1995.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He is the only African player to win the Ballon d’Or.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "yaya-toure",
+    "name": "Yaya Touré",
+    "shortName": "Yaya Touré",
+    "aliases": [
+      "Yaya Toure",
+      "Gnégnéri Yaya Touré"
+    ],
+    "acceptedAnswers": [
+      "yaya toure",
+      "yaya"
+    ],
+    "nationality": "Ivory Coast",
+    "nationalityCode": "CIV",
+    "flag": "🇨🇮",
+    "dateOfBirth": "1983-05-13",
+    "position": "Midfielder",
+    "secondaryPositions": [
+      "Defensive Midfielder"
+    ],
+    "currentClub": null,
+    "formerClubs": [
+      "Beveren",
+      "Metalurh Donetsk",
+      "Olympiacos",
+      "AS Monaco",
+      "FC Barcelona",
+      "Manchester City",
+      "Qingdao Huanghai"
+    ],
+    "achievements": [
+      "4× Premier League title",
+      "Africa Cup of Nations 2015",
+      "Champions League 2009",
+      "4× African Footballer of the Year"
+    ],
+    "biography": "Ivorian midfield powerhouse who was the heartbeat of Manchester City’s title teams.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "man-city",
+      "barcelona",
+      "africa"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Ivory Coast internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Midfielder.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for FC Barcelona and Manchester City.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won four Premier League titles with Manchester City.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won the Africa Cup of Nations with Ivory Coast in 2015.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "toni-kroos",
+    "name": "Toni Kroos",
+    "shortName": "Kroos",
+    "aliases": [
+      "Toni Kroos"
+    ],
+    "acceptedAnswers": [
+      "toni kroos",
+      "kroos"
+    ],
+    "nationality": "Germany",
+    "nationalityCode": "GER",
+    "flag": "🇩🇪",
+    "dateOfBirth": "1990-01-04",
+    "position": "Midfielder",
+    "secondaryPositions": [
+      "Central Midfielder"
+    ],
+    "currentClub": null,
+    "formerClubs": [
+      "Bayern Munich",
+      "Bayer Leverkusen",
+      "Real Madrid"
+    ],
+    "achievements": [
+      "FIFA World Cup 2014",
+      "6× Champions League",
+      "5× La Liga"
+    ],
+    "biography": "German midfield metronome who won six Champions Leagues across Bayern and Real Madrid.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "world-cup",
+      "real-madrid",
+      "bayern"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Germany internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Midfielder.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Bayern Munich and Real Madrid.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the FIFA World Cup with Germany in 2014.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won six Champions League titles.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "thomas-muller",
+    "name": "Thomas Müller",
+    "shortName": "Müller",
+    "aliases": [
+      "Thomas Muller",
+      "Der Raumdeuter"
+    ],
+    "acceptedAnswers": [
+      "thomas muller",
+      "muller",
+      "der raumdeuter"
+    ],
+    "nationality": "Germany",
+    "nationalityCode": "GER",
+    "flag": "🇩🇪",
+    "dateOfBirth": "1989-09-13",
+    "position": "Forward",
+    "secondaryPositions": [
+      "Attacking Midfielder"
+    ],
+    "currentClub": "Vancouver Whitecaps",
+    "formerClubs": [
+      "Bayern Munich"
+    ],
+    "achievements": [
+      "FIFA World Cup 2014",
+      "World Cup Golden Boot 2010",
+      "2× Champions League",
+      "13× Bundesliga"
+    ],
+    "biography": "German forward and Bayern icon, World Cup winner and one of the most prolific players in history.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "world-cup",
+      "bayern",
+      "legend"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents Germany internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He spent most of his career at Bayern Munich before joining Vancouver Whitecaps.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the FIFA World Cup with Germany in 2014.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won the Golden Boot at the 2010 World Cup.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "manuel-neuer",
+    "name": "Manuel Neuer",
+    "shortName": "Neuer",
+    "aliases": [
+      "Manuel Peter Neuer"
+    ],
+    "acceptedAnswers": [
+      "manuel neuer",
+      "neuer"
+    ],
+    "nationality": "Germany",
+    "nationalityCode": "GER",
+    "flag": "🇩🇪",
+    "dateOfBirth": "1986-03-27",
+    "position": "Goalkeeper",
+    "secondaryPositions": [],
+    "currentClub": "Bayern Munich",
+    "formerClubs": [
+      "Schalke 04"
+    ],
+    "achievements": [
+      "FIFA World Cup 2014",
+      "2× Champions League",
+      "11× Bundesliga"
+    ],
+    "biography": "German goalkeeper who redefined the sweeper-keeper role and won the 2014 World Cup.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "world-cup",
+      "bayern",
+      "goalkeeper"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents Germany internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Goalkeeper.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He has played for Bayern Munich since 2011.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the FIFA World Cup with Germany in 2014.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He is known as a “sweeper-keeper” for his style of play.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "mesut-ozil",
+    "name": "Mesut Özil",
+    "shortName": "Özil",
+    "aliases": [
+      "Mesut Ozil"
+    ],
+    "acceptedAnswers": [
+      "mesut ozil",
+      "ozil"
+    ],
+    "nationality": "Germany",
+    "nationalityCode": "GER",
+    "flag": "🇩🇪",
+    "dateOfBirth": "1988-10-15",
+    "position": "Midfielder",
+    "secondaryPositions": [
+      "Attacking Midfielder"
+    ],
+    "currentClub": null,
+    "formerClubs": [
+      "Schalke 04",
+      "Werder Bremen",
+      "Real Madrid",
+      "Arsenal",
+      "Fenerbahçe",
+      "İstanbul Başakşehir"
+    ],
+    "achievements": [
+      "FIFA World Cup 2014",
+      "Champions League 2013 (Real Madrid)",
+      "3× FA Cup (Arsenal)"
+    ],
+    "biography": "German playmaker famed for his vision and passing, World Cup winner in 2014.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "world-cup",
+      "real-madrid",
+      "arsenal"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Germany internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Midfielder.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Real Madrid and Arsenal.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the FIFA World Cup with Germany in 2014.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He is one of the most prolific assist providers in Premier League history.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "mario-gotze",
+    "name": "Mario Götze",
+    "shortName": "Götze",
+    "aliases": [
+      "Mario Gotze"
+    ],
+    "acceptedAnswers": [
+      "mario gotze",
+      "gotze"
+    ],
+    "nationality": "Germany",
+    "nationalityCode": "GER",
+    "flag": "🇩🇪",
+    "dateOfBirth": "1992-06-03",
+    "position": "Midfielder",
+    "secondaryPositions": [
+      "Attacking Midfielder"
+    ],
+    "currentClub": "PSV Eindhoven",
+    "formerClubs": [
+      "Borussia Dortmund",
+      "Bayern Munich",
+      "Manchester City"
+    ],
+    "achievements": [
+      "FIFA World Cup 2014 (final winning goal)",
+      "Champions League 2013",
+      "3× Bundesliga"
+    ],
+    "biography": "German midfielder who scored the winning goal in the 2014 World Cup final.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "world-cup",
+      "bayern",
+      "dortmund"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represents Germany internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Midfielder.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Borussia Dortmund and Bayern Munich.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He scored the winning goal in the 2014 World Cup final.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won the Champions League with Bayern Munich in 2013.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": false,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "andrea-pirlo",
+    "name": "Andrea Pirlo",
+    "shortName": "Pirlo",
+    "aliases": [
+      "L'Architetto"
+    ],
+    "acceptedAnswers": [
+      "andrea pirlo",
+      "pirlo"
+    ],
+    "nationality": "Italy",
+    "nationalityCode": "ITA",
+    "flag": "🇮🇹",
+    "dateOfBirth": "1979-05-19",
+    "position": "Midfielder",
+    "secondaryPositions": [
+      "Defensive Midfielder"
+    ],
+    "currentClub": null,
+    "formerClubs": [
+      "Brescia",
+      "Inter",
+      "AC Milan",
+      "Juventus",
+      "New York City FC"
+    ],
+    "achievements": [
+      "FIFA World Cup 2006",
+      "2× Champions League",
+      "6× Serie A"
+    ],
+    "biography": "Italian midfield artist revered for his passing, free kicks and calm under pressure.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "world-cup",
+      "ac-milan",
+      "juventus",
+      "legend"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Italy internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Midfielder.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for AC Milan and Juventus.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the FIFA World Cup with Italy in 2006.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He is famous for his passing range and free kicks.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "francesco-totti",
+    "name": "Francesco Totti",
+    "shortName": "Totti",
+    "aliases": [
+      "Er Pupone",
+      "Il Capitano"
+    ],
+    "acceptedAnswers": [
+      "francesco totti",
+      "totti"
+    ],
+    "nationality": "Italy",
+    "nationalityCode": "ITA",
+    "flag": "🇮🇹",
+    "dateOfBirth": "1976-09-27",
+    "position": "Forward",
+    "secondaryPositions": [
+      "Attacking Midfielder"
+    ],
+    "currentClub": null,
+    "formerClubs": [
+      "AS Roma"
+    ],
+    "achievements": [
+      "FIFA World Cup 2006",
+      "2× Serie A",
+      "Roma’s all-time top scorer"
+    ],
+    "biography": "AS Roma one-club legend and World Cup winner, the eternal captain of the Giallorossi.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "world-cup",
+      "roma",
+      "legend"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Italy internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He spent his entire career at AS Roma.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the FIFA World Cup with Italy in 2006.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He is Roma’s all-time top scorer and captain.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "alessandro-del-piero",
+    "name": "Alessandro Del Piero",
+    "shortName": "Del Piero",
+    "aliases": [
+      "Alex Del Piero"
+    ],
+    "acceptedAnswers": [
+      "alessandro del piero",
+      "del piero"
+    ],
+    "nationality": "Italy",
+    "nationalityCode": "ITA",
+    "flag": "🇮🇹",
+    "dateOfBirth": "1974-11-09",
+    "position": "Forward",
+    "secondaryPositions": [
+      "Attacking Midfielder"
+    ],
+    "currentClub": null,
+    "formerClubs": [
+      "Padova",
+      "Juventus",
+      "Sydney FC",
+      "Delhi Dynamos"
+    ],
+    "achievements": [
+      "FIFA World Cup 2006",
+      "Champions League 1996",
+      "Juventus’ all-time top scorer"
+    ],
+    "biography": "Juventus icon and World Cup winner, the club’s all-time top scorer.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "world-cup",
+      "juventus",
+      "legend"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Italy internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played most of his career for Juventus.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the FIFA World Cup with Italy in 2006.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He is Juventus’ all-time top scorer.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "xabi-alonso",
+    "name": "Xabi Alonso",
+    "shortName": "Xabi Alonso",
+    "aliases": [
+      "Xabier Alonso Olano"
+    ],
+    "acceptedAnswers": [
+      "xabi alonso",
+      "xabier alonso olano"
+    ],
+    "nationality": "Spain",
+    "nationalityCode": "ESP",
+    "flag": "🇪🇸",
+    "dateOfBirth": "1981-11-25",
+    "position": "Midfielder",
+    "secondaryPositions": [
+      "Defensive Midfielder"
+    ],
+    "currentClub": null,
+    "formerClubs": [
+      "Real Sociedad",
+      "Liverpool",
+      "Real Madrid",
+      "Bayern Munich"
+    ],
+    "achievements": [
+      "FIFA World Cup 2010",
+      "Euro 2008 & 2012",
+      "Champions League 2005 (Liverpool)"
+    ],
+    "biography": "Spanish midfield general who won the Champions League in Istanbul and the World Cup in 2010.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "world-cup",
+      "liverpool",
+      "real-madrid"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Spain internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Midfielder.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Liverpool, Real Madrid and Bayern Munich.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the FIFA World Cup with Spain in 2010.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won the Champions League with Liverpool in 2005.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "fernando-torres",
+    "name": "Fernando Torres",
+    "shortName": "Torres",
+    "aliases": [
+      "El Niño"
+    ],
+    "acceptedAnswers": [
+      "fernando torres",
+      "torres",
+      "el nino"
+    ],
+    "nationality": "Spain",
+    "nationalityCode": "ESP",
+    "flag": "🇪🇸",
+    "dateOfBirth": "1984-03-20",
+    "position": "Forward",
+    "secondaryPositions": [],
+    "currentClub": null,
+    "formerClubs": [
+      "Atlético Madrid",
+      "Liverpool",
+      "Chelsea",
+      "AC Milan",
+      "Sagan Tosu"
+    ],
+    "achievements": [
+      "FIFA World Cup 2010",
+      "Euro 2008 (final winning goal) & 2012",
+      "Champions League 2014"
+    ],
+    "biography": "Spanish striker “El Niño”, hero of the Euro 2008 final and World Cup winner.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "world-cup",
+      "liverpool",
+      "chelsea",
+      "atletico"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Spain internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Liverpool, Chelsea and Atlético Madrid.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He scored the winning goal in the Euro 2008 final.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won the Golden Boot at Euro 2012.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "david-villa",
+    "name": "David Villa",
+    "shortName": "Villa",
+    "aliases": [
+      "El Guaje"
+    ],
+    "acceptedAnswers": [
+      "david villa",
+      "villa",
+      "el guaje"
+    ],
+    "nationality": "Spain",
+    "nationalityCode": "ESP",
+    "flag": "🇪🇸",
+    "dateOfBirth": "1981-07-01",
+    "position": "Forward",
+    "secondaryPositions": [
+      "Left Winger"
+    ],
+    "currentClub": null,
+    "formerClubs": [
+      "Sporting Gijón",
+      "Zaragoza",
+      "Valencia",
+      "FC Barcelona",
+      "Atlético Madrid",
+      "Melbourne City",
+      "New York City FC",
+      "Vissel Kobe"
+    ],
+    "achievements": [
+      "FIFA World Cup 2010",
+      "Euro 2008 Golden Boot",
+      "Champions League 2011",
+      "Spain’s all-time top scorer"
+    ],
+    "biography": "Spanish striker and his country’s all-time top scorer, World Cup winner in 2010.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "world-cup",
+      "barcelona",
+      "spain"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Spain internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for FC Barcelona and Valencia.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the FIFA World Cup with Spain in 2010.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He is Spain’s all-time top scorer.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "cesc-fabregas",
+    "name": "Cesc Fàbregas",
+    "shortName": "Fàbregas",
+    "aliases": [
+      "Cesc Fabregas",
+      "Francesc Fàbregas Soler"
+    ],
+    "acceptedAnswers": [
+      "cesc fabregas",
+      "fabregas",
+      "cesc"
+    ],
+    "nationality": "Spain",
+    "nationalityCode": "ESP",
+    "flag": "🇪🇸",
+    "dateOfBirth": "1987-05-04",
+    "position": "Midfielder",
+    "secondaryPositions": [
+      "Attacking Midfielder"
+    ],
+    "currentClub": null,
+    "formerClubs": [
+      "Arsenal",
+      "FC Barcelona",
+      "Chelsea",
+      "AS Monaco",
+      "Como"
+    ],
+    "achievements": [
+      "FIFA World Cup 2010",
+      "Euro 2008 & 2012",
+      "Champions League 2009",
+      "2× Premier League title"
+    ],
+    "biography": "Spanish playmaker who starred for Arsenal, Barcelona and Chelsea, World Cup winner in 2010.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "world-cup",
+      "arsenal",
+      "barcelona",
+      "chelsea"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Spain internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Midfielder.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Arsenal, Barcelona and Chelsea.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the FIFA World Cup with Spain in 2010.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won Euro 2008 and Euro 2012 with Spain.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "gerard-pique",
+    "name": "Gerard Piqué",
+    "shortName": "Piqué",
+    "aliases": [
+      "Gerard Pique",
+      "Gerard Piqué Bernabéu"
+    ],
+    "acceptedAnswers": [
+      "gerard pique",
+      "pique"
+    ],
+    "nationality": "Spain",
+    "nationalityCode": "ESP",
+    "flag": "🇪🇸",
+    "dateOfBirth": "1987-02-02",
+    "position": "Defender",
+    "secondaryPositions": [
+      "Centre-Back"
+    ],
+    "currentClub": null,
+    "formerClubs": [
+      "Manchester United",
+      "Zaragoza",
+      "FC Barcelona"
+    ],
+    "achievements": [
+      "FIFA World Cup 2010",
+      "Euro 2012",
+      "3× Champions League",
+      "Treble 2009"
+    ],
+    "biography": "Barcelona defensive stalwart and World Cup winner, part of the club’s greatest teams.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "easy",
+    "tags": [
+      "world-cup",
+      "barcelona",
+      "defender"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Spain internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Defender.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for FC Barcelona and Manchester United.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the FIFA World Cup with Spain in 2010.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won the treble with Barcelona in 2009.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "carles-puyol",
+    "name": "Carles Puyol",
+    "shortName": "Puyol",
+    "aliases": [
+      "Tiburón"
+    ],
+    "acceptedAnswers": [
+      "carles puyol",
+      "puyol"
+    ],
+    "nationality": "Spain",
+    "nationalityCode": "ESP",
+    "flag": "🇪🇸",
+    "dateOfBirth": "1978-04-13",
+    "position": "Defender",
+    "secondaryPositions": [
+      "Centre-Back"
+    ],
+    "currentClub": null,
+    "formerClubs": [
+      "FC Barcelona"
+    ],
+    "achievements": [
+      "FIFA World Cup 2010",
+      "Euro 2008 & 2012",
+      "3× Champions League"
+    ],
+    "biography": "Barcelona captain and defensive rock, World Cup winner and symbol of the club’s golden era.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "world-cup",
+      "barcelona",
+      "legend",
+      "defender"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Spain internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Defender.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He spent his entire career at FC Barcelona.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He captained Spain at the 2010 World Cup.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won three Champions League titles with Barcelona.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "victor-valdes",
+    "name": "Victor Valdés",
+    "shortName": "Valdés",
+    "aliases": [
+      "Victor Valdes",
+      "La Pantera de L'Hospitalet"
+    ],
+    "acceptedAnswers": [
+      "victor valdes",
+      "valdes"
+    ],
+    "nationality": "Spain",
+    "nationalityCode": "ESP",
+    "flag": "🇪🇸",
+    "dateOfBirth": "1982-01-14",
+    "position": "Goalkeeper",
+    "secondaryPositions": [],
+    "currentClub": null,
+    "formerClubs": [
+      "FC Barcelona",
+      "Middlesbrough"
+    ],
+    "achievements": [
+      "FIFA World Cup 2010",
+      "Euro 2010 & 2012",
+      "3× Champions League",
+      "5× Zamora Trophy"
+    ],
+    "biography": "Barcelona goalkeeper who won three Champions Leagues and the World Cup with Spain.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "expert",
+    "tags": [
+      "world-cup",
+      "barcelona",
+      "goalkeeper"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Spain internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Goalkeeper.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for FC Barcelona and Middlesbrough.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the FIFA World Cup with Spain in 2010.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won three Champions League titles with Barcelona.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "oliver-kahn",
+    "name": "Oliver Kahn",
+    "shortName": "Kahn",
+    "aliases": [
+      "Der Titan"
+    ],
+    "acceptedAnswers": [
+      "oliver kahn",
+      "kahn",
+      "der titan"
+    ],
+    "nationality": "Germany",
+    "nationalityCode": "GER",
+    "flag": "🇩🇪",
+    "dateOfBirth": "1969-06-15",
+    "position": "Goalkeeper",
+    "secondaryPositions": [],
+    "currentClub": null,
+    "formerClubs": [
+      "Borussia Mönchengladbach",
+      "Bayern Munich"
+    ],
+    "achievements": [
+      "World Cup Golden Glove 2002",
+      "Ballon d’Or runner-up 2002",
+      "8× Bundesliga",
+      "Champions League 2001"
+    ],
+    "biography": "German goalkeeping legend “Der Titan”, World Cup final hero in 2002.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "expert",
+    "tags": [
+      "bayern",
+      "goalkeeper",
+      "legend"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Germany internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Goalkeeper.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Bayern Munich and Borussia Mönchengladbach.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the Golden Glove at the 2002 World Cup.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He finished runner-up in the 2002 Ballon d’Or.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "philipp-lahm",
+    "name": "Philipp Lahm",
+    "shortName": "Lahm",
+    "aliases": [
+      "Philipp Lahm"
+    ],
+    "acceptedAnswers": [
+      "philipp lahm",
+      "lahm"
+    ],
+    "nationality": "Germany",
+    "nationalityCode": "GER",
+    "flag": "🇩🇪",
+    "dateOfBirth": "1983-11-11",
+    "position": "Defender",
+    "secondaryPositions": [
+      "Right-Back",
+      "Defensive Midfielder"
+    ],
+    "currentClub": null,
+    "formerClubs": [
+      "Bayern Munich"
+    ],
+    "achievements": [
+      "FIFA World Cup 2014 (captain)",
+      "Champions League 2013",
+      "7× Bundesliga"
+    ],
+    "biography": "Bayern one-club legend and Germany captain who lifted the 2014 World Cup.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "world-cup",
+      "bayern",
+      "legend",
+      "defender"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Germany internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Defender.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He spent his entire career at Bayern Munich.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He captained Germany to victory at the 2014 World Cup.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He is regarded as one of the greatest right-backs of all time.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "bastian-schweinsteiger",
+    "name": "Bastian Schweinsteiger",
+    "shortName": "Schweinsteiger",
+    "aliases": [
+      "Basti"
+    ],
+    "acceptedAnswers": [
+      "bastian schweinsteiger",
+      "schweinsteiger",
+      "basti"
+    ],
+    "nationality": "Germany",
+    "nationalityCode": "GER",
+    "flag": "🇩🇪",
+    "dateOfBirth": "1984-08-01",
+    "position": "Midfielder",
+    "secondaryPositions": [
+      "Defensive Midfielder"
+    ],
+    "currentClub": null,
+    "formerClubs": [
+      "Bayern Munich",
+      "Manchester United",
+      "Chicago Fire"
+    ],
+    "achievements": [
+      "FIFA World Cup 2014",
+      "Champions League 2013",
+      "8× Bundesliga"
+    ],
+    "biography": "German midfield warrior who won the World Cup in 2014 and the Champions League with Bayern.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "world-cup",
+      "bayern",
+      "man-utd"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Germany internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Midfielder.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Bayern Munich and Manchester United.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He won the FIFA World Cup with Germany in 2014.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won the Champions League with Bayern Munich in 2013.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "miroslav-klose",
+    "name": "Miroslav Klose",
+    "shortName": "Klose",
+    "aliases": [
+      "Miro"
+    ],
+    "acceptedAnswers": [
+      "miroslav klose",
+      "klose",
+      "miro"
+    ],
+    "nationality": "Germany",
+    "nationalityCode": "GER",
+    "flag": "🇩🇪",
+    "dateOfBirth": "1978-06-09",
+    "position": "Forward",
+    "secondaryPositions": [],
+    "currentClub": null,
+    "formerClubs": [
+      "FC 08 Homburg",
+      "Kaiserslautern",
+      "Werder Bremen",
+      "Bayern Munich",
+      "Lazio"
+    ],
+    "achievements": [
+      "World Cup all-time top scorer (16 goals)",
+      "World Cup Golden Boot 2006",
+      "FIFA World Cup 2014"
+    ],
+    "biography": "German striker and the all-time top scorer at the FIFA World Cup with 16 goals.",
+    "imageUrl": null,
+    "imageCredit": null,
+    "imageSource": null,
+    "difficulty": "medium",
+    "tags": [
+      "world-cup",
+      "bayern",
+      "striker"
+    ],
+    "clues": [
+      {
+        "clueId": "c1",
+        "category": "Nationality",
+        "text": "He represented Germany internationally.",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "clueId": "c2",
+        "category": "Position",
+        "text": "His primary position is Forward.",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "clueId": "c3",
+        "category": "Club",
+        "text": "He played for Bayern Munich, Werder Bremen and Lazio.",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "clueId": "c4",
+        "category": "Achievement",
+        "text": "He is the all-time top scorer at the FIFA World Cup with 16 goals.",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "clueId": "c5",
+        "category": "Career Fact",
+        "text": "He won the Golden Boot at the 2006 World Cup.",
+        "order": 5,
+        "enabled": true
+      }
+    ],
+    "isPublished": true,
+    "isFeatured": false,
+    "isRetired": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  }
+]
