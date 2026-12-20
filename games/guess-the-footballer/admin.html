@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#0b0e0c" />
+  <title>Admin · GUESS THE FOOTBALLER</title>
+  <link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/admin.css" />
+</head>
+<body class="admin-body">
+
+  <!-- ============ LOGIN ============ -->
+  <div id="admin-login" class="admin-auth" hidden>
+    <div class="auth-card">
+      <div class="logo-mark logo-mark-xl" aria-hidden="true">
+        <svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="3"/><path d="M32 13l7.6 5.5-2.9 8.9h-9.4l-2.9-8.9L32 13z" fill="currentColor"/><path d="M17.5 26.5 12 35.8l8.3 6h11.4l8.3-6-5.5-9.3" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+      </div>
+      <h1>GUESS THE FOOTBALLER</h1>
+      <p class="muted">Administrator sign-in</p>
+
+      <div id="login-demo-note" class="notice notice-warn" hidden>
+        <strong>Firebase isn't configured yet.</strong> You can explore the admin panel in
+        <strong>local demo mode</strong> (changes stay in this browser only), or follow the
+        <a href="README.md" target="_blank" rel="noopener">setup guide</a> to connect Firestore.
+      </div>
+
+      <form id="login-form" novalidate>
+        <label class="field"><span>Email</span>
+          <input type="email" id="login-email" autocomplete="username" placeholder="admin@example.com" required />
+        </label>
+        <label class="field"><span>Password</span>
+          <input type="password" id="login-password" autocomplete="current-password" placeholder="••••••••" required />
+        </label>
+        <p class="form-error" id="login-error" role="alert"></p>
+        <button type="submit" class="btn btn-primary btn-block" id="login-btn">Sign in</button>
+      </form>
+
+      <button class="btn btn-ghost btn-block mt-1" id="btn-enter-demo" hidden>Continue in local demo mode →</button>
+
+      <p class="muted small center mt-2">
+        No account? The admin account is created manually in the Firebase Console —
+        see step 4 of the <a href="README.md" target="_blank" rel="noopener">setup guide</a>.
+      </p>
+      <p class="muted small center">Crafted with passion by <strong>Fahmid Islam Fahad</strong></p>
+    </div>
+  </div>
+
+  <!-- ============ ACCESS DENIED ============ -->
+  <div id="admin-denied" class="admin-auth" hidden>
+    <div class="auth-card">
+      <div class="denied-icon">🚫</div>
+      <h1>Access denied</h1>
+      <p class="muted" id="denied-msg">This account isn't authorised as an administrator.</p>
+      <div class="notice">
+        <strong>Your UID:</strong>
+        <code id="denied-uid" class="mono">—</code>
+        <button class="btn btn-ghost btn-sm" id="btn-copy-uid">Copy</button>
+      </div>
+      <p class="muted small">
+        To grant access: open Firebase Console → Firestore → create document
+        <code class="mono">admins</code>/<code class="mono">config</code> with field
+        <code class="mono">uids</code> (array) containing this UID. Full steps in the README, step 5.
+      </p>
+      <button class="btn btn-outline btn-block mt-1" id="btn-denied-signout">Sign out</button>
+      <p class="muted small center">Crafted with passion by <strong>Fahmid Islam Fahad</strong></p>
+    </div>
+  </div>
+
+  <!-- ============ APP SHELL ============ -->
+  <div id="admin-app" class="admin-shell" hidden>
+    <aside class="admin-side" id="admin-side">
+      <div class="side-brand">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="3"/><path d="M32 13l7.6 5.5-2.9 8.9h-9.4l-2.9-8.9L32 13z" fill="currentColor"/></svg>
+        </span>
+        <div>
+          <strong>GTF ADMIN</strong>
+          <span class="muted small">Control centre</span>
+        </div>
+      </div>
+      <nav class="side-nav" id="side-nav">
+        <button class="side-link active" data-section="dashboard">📊 Dashboard</button>
+        <button class="side-link" data-section="players">⚽ Footballers</button>
+        <button class="side-link" data-section="import">📦 Import / Export</button>
+        <button class="side-link" data-section="settings">⚙️ Settings</button>
+        <button class="side-link" data-section="daily">📅 Daily Challenge</button>
+        <button class="side-link" data-section="users">👥 Users</button>
+        <button class="side-link" data-section="announce">📣 Announcements</button>
+        <button class="side-link" data-section="logs">🧾 Activity log</button>
+      </nav>
+      <div class="side-foot">
+        <a href="index.html" target="_blank" rel="noopener">← Back to game</a>
+        <p class="muted tiny">Crafted with passion by<br/><strong>Fahmid Islam Fahad</strong></p>
+      </div>
+    </aside>
+
+    <div class="admin-main">
+      <header class="admin-top">
+        <button class="icon-btn" id="btn-side-toggle" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <h2 id="section-title">Dashboard</h2>
+        <div class="top-right">
+          <span class="mode-pill" id="data-mode-pill">…</span>
+          <span class="muted small" id="admin-who">—</span>
+          <button class="btn btn-ghost btn-sm" id="btn-logout">Log out</button>
+        </div>
+      </header>
+
+      <main class="admin-content" id="admin-content">
+
+        <!-- ===== DASHBOARD ===== -->
+        <section class="admin-section" id="sec-dashboard">
+          <div id="dash-notice"></div>
+          <div class="kpi-grid" id="kpi-grid">
+            <div class="kpi"><span>Footballers</span><strong id="kpi-players">…</strong></div>
+            <div class="kpi"><span>Active</span><strong id="kpi-active">…</strong></div>
+            <div class="kpi"><span>Inactive</span><strong id="kpi-inactive">…</strong></div>
+            <div class="kpi"><span>Game sessions</span><strong id="kpi-sessions">…</strong></div>
+            <div class="kpi"><span>Registered users</span><strong id="kpi-users">…</strong></div>
+            <div class="kpi"><span>Daily plays today</span><strong id="kpi-daily">…</strong></div>
+            <div class="kpi"><span>Leaderboard entries</span><strong id="kpi-subs">…</strong></div>
+            <div class="kpi"><span>Activity log entries</span><strong id="kpi-logs">…</strong></div>
+          </div>
+
+          <div class="panel-row">
+            <div class="panel">
+              <h3>Players by difficulty</h3>
+              <div id="chart-difficulty" class="bar-chart"></div>
+            </div>
+            <div class="panel">
+              <h3>Quick actions</h3>
+              <div class="quick-actions">
+                <button class="btn btn-primary" data-goto="players">+ Add footballer</button>
+                <button class="btn btn-outline" data-goto="import">Import JSON</button>
+                <button class="btn btn-outline" data-goto="daily">Today's challenge</button>
+                <button class="btn btn-outline" data-goto="announce">New announcement</button>
+              </div>
+              <p class="muted small mt-1" id="dash-config-note"></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== FOOTBALLERS ===== -->
+        <section class="admin-section" id="sec-players" hidden>
+          <div class="toolbar">
+            <input type="search" id="player-search" class="search-input" placeholder="Search by name…" aria-label="Search players" />
+            <select id="filter-nationality"><option value="">All nationalities</option></select>
+            <select id="filter-club"><option value="">All clubs</option></select>
+            <select id="filter-position"><option value="">All positions</option></select>
+            <select id="filter-difficulty">
+              <option value="">All difficulties</option>
+              <option value="easy">Easy</option>
+              <option value="medium">Medium</option>
+              <option value="hard">Hard</option>
+            </select>
+            <select id="filter-active">
+              <option value="">Any status</option>
+              <option value="true">Active only</option>
+              <option value="false">Inactive only</option>
+            </select>
+            <button class="btn btn-primary" id="btn-add-player">+ Add</button>
+          </div>
+
+          <div class="table-wrap">
+            <table class="admin-table" id="players-table">
+              <thead>
+                <tr>
+                  <th>Name</th><th>Nationality</th><th>Position</th><th>Clubs</th>
+                  <th>Difficulty</th><th>Status</th><th class="col-actions">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="players-tbody"></tbody>
+            </table>
+          </div>
+          <div class="table-foot">
+            <span class="muted small" id="players-count"></span>
+            <button class="btn btn-ghost btn-sm" id="players-more" hidden>Load more →</button>
+          </div>
+        </section>
+
+        <!-- ===== IMPORT / EXPORT ===== -->
+        <section class="admin-section" id="sec-import" hidden>
+          <div class="panel-row">
+            <div class="panel">
+              <h3>Import JSON</h3>
+              <p class="muted small">Upload a <code>.json</code> file exported from this admin (or matching the schema in the README).</p>
+              <label class="file-drop" id="file-drop">
+                <input type="file" id="import-file" accept=".json,application/json" hidden />
+                <span>📁 Choose a .json file<br/><small class="muted">or drag &amp; drop it here</small></span>
+              </label>
+
+              <div id="import-preview" hidden>
+                <div class="import-summary" id="import-summary"></div>
+                <label class="field">
+                  <span>Import strategy</span>
+                  <select id="import-strategy">
+                    <option value="upsert">Add new + update existing (recommended)</option>
+                    <option value="new">Add new records only (skip duplicates)</option>
+                    <option value="update">Update existing records only</option>
+                    <option value="skip">Skip duplicates (add only truly new)</option>
+                  </select>
+                </label>
+                <div class="progress thin"><span id="import-progress"></span></div>
+                <p class="muted small" id="import-status">Ready to import.</p>
+                <div class="btn-row">
+                  <button class="btn btn-primary" id="btn-run-import">Run import</button>
+                  <button class="btn btn-ghost" id="btn-cancel-import">Clear</button>
+                </div>
+                <div class="table-wrap mt-1">
+                  <table class="admin-table compact">
+                    <thead><tr><th>#</th><th>Name</th><th>Nationality</th><th>Difficulty</th><th>Status</th></tr></thead>
+                    <tbody id="import-rows"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <div class="panel">
+              <h3>Export JSON</h3>
+              <p class="muted small">Downloads a file that can be re-imported later — perfect for backups.</p>
+              <label class="field"><span>Scope</span>
+                <select id="export-scope">
+                  <option value="all">All footballers</option>
+                  <option value="active">Active only</option>
+                  <option value="easy">Difficulty: easy</option>
+                  <option value="medium">Difficulty: medium</option>
+                  <option value="hard">Difficulty: hard</option>
+                </select>
+              </label>
+              <label class="field"><span>Or one nationality</span>
+                <input type="text" id="export-nationality" placeholder="e.g. Brazil (optional)" />
+              </label>
+              <button class="btn btn-primary" id="btn-export">⬇ Download JSON</button>
+              <div class="notice mt-1" id="export-note" hidden></div>
+            </div>
+          </div>
+
+          <div class="panel mt-1">
+            <h3>Starter database</h3>
+            <p class="muted small">New to this? Download the bundled sample of 50+ real footballers and import it — you'll be playing in under a minute.</p>
+            <div class="btn-row">
+              <a class="btn btn-outline" href="assets/data/players.sample.json" download>⬇ Sample players JSON</a>
+              <button class="btn btn-ghost" id="btn-download-template">⬇ Empty template</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== SETTINGS ===== -->
+        <section class="admin-section" id="sec-settings" hidden>
+          <form id="settings-form">
+            <div class="panel-row">
+              <div class="panel">
+                <h3>General</h3>
+                <label class="field"><span>Game title</span><input type="text" id="set-title" maxlength="60" /></label>
+                <label class="field"><span>Hero heading</span><input type="text" id="set-hero" maxlength="80" /></label>
+                <label class="field"><span>Homepage subtitle</span><textarea id="set-subtitle" maxlength="200"></textarea></label>
+                <label class="check"><input type="checkbox" id="set-maintenance" /><span>Maintenance mode (blocks play)</span></label>
+                <label class="check"><input type="checkbox" id="set-hints" /><span>Allow hints</span></label>
+                <label class="check"><input type="checkbox" id="set-skip" /><span>Allow skipping</span></label>
+                <label class="check"><input type="checkbox" id="set-negative" /><span>Allow negative scores</span></label>
+              </div>
+
+              <div class="panel">
+                <h3>Game modes</h3>
+                <div id="mode-toggles" class="check-list"></div>
+
+                <h3 class="mt-1">Attempts per question</h3>
+                <div class="grid-2" id="attempts-inputs"></div>
+              </div>
+            </div>
+
+            <div class="panel-row">
+              <div class="panel">
+                <h3>Scoring</h3>
+                <div class="grid-2">
+                  <label class="field"><span>1st attempt</span><input type="number" id="sc-1" min="0" max="1000" /></label>
+                  <label class="field"><span>2nd attempt</span><input type="number" id="sc-2" min="0" max="1000" /></label>
+                  <label class="field"><span>3rd attempt</span><input type="number" id="sc-3" min="0" max="1000" /></label>
+                  <label class="field"><span>4th attempt</span><input type="number" id="sc-4" min="0" max="1000" /></label>
+                  <label class="field"><span>Hint penalty</span><input type="number" id="sc-hint" min="0" max="500" /></label>
+                  <label class="field"><span>Skip points</span><input type="number" id="sc-skip" min="-500" max="500" /></label>
+                  <label class="field"><span>Endless easy bonus</span><input type="number" id="sc-easy" min="0" max="500" /></label>
+                  <label class="field"><span>Endless medium bonus</span><input type="number" id="sc-med" min="0" max="500" /></label>
+                  <label class="field"><span>Endless hard bonus</span><input type="number" id="sc-hard" min="0" max="500" /></label>
+                </div>
+              </div>
+
+              <div class="panel">
+                <h3>Sessions &amp; Daily</h3>
+                <label class="field"><span>Questions per session</span><input type="number" id="set-qcount" min="1" max="50" /></label>
+                <label class="check"><input type="checkbox" id="set-daily-enabled" /><span>Daily challenge enabled</span></label>
+                <label class="field"><span>Daily questions</span><input type="number" id="set-daily-count" min="1" max="25" /></label>
+                <label class="field"><span>Daily difficulty</span>
+                  <select id="set-daily-diff">
+                    <option value="easy">Easy</option><option value="medium">Medium</option>
+                    <option value="hard">Hard</option><option value="mixed">Mixed</option>
+                  </select>
+                </label>
+                <label class="field"><span>Endless: easy rounds</span><input type="number" id="set-endless-easy" min="1" max="50" /></label>
+                <label class="field"><span>Endless: medium rounds</span><input type="number" id="set-endless-med" min="1" max="50" /></label>
+
+                <h3 class="mt-1">Leaderboard</h3>
+                <label class="field"><span>Mode</span>
+                  <select id="set-lb-mode">
+                    <option value="off">Off — shown as unavailable (recommended)</option>
+                    <option value="community">Community — authenticated, labelled unverified</option>
+                  </select>
+                </label>
+                <p class="muted tiny">There is no cheat-proof server validation on GitHub Pages — community scores are always displayed as unverified.</p>
+              </div>
+            </div>
+
+            <div class="btn-row">
+              <button type="submit" class="btn btn-primary btn-lg" id="btn-save-settings">Save settings</button>
+              <span class="muted small" id="settings-saved"></span>
+            </div>
+          </form>
+        </section>
+
+        <!-- ===== DAILY ===== -->
+        <section class="admin-section" id="sec-daily" hidden>
+          <div class="panel-row">
+            <div class="panel">
+              <h3>Today's challenge <span class="muted small" id="daily-date"></span></h3>
+              <div id="daily-current" class="daily-admin-card">Loading…</div>
+
+              <h3 class="mt-1">Pin a specific player</h3>
+              <p class="muted small">Overrides the deterministic pick for today. Everyone sees your pinned sequence.</p>
+              <label class="field"><span>Footballer</span>
+                <input type="text" id="daily-player-search" list="daily-player-list" placeholder="Type a name…" />
+                <datalist id="daily-player-list"></datalist>
+              </label>
+              <div id="daily-selected" class="tag-list"></div>
+              <div class="btn-row">
+                <button class="btn btn-primary" id="btn-daily-publish">Publish today's challenge</button>
+                <button class="btn btn-ghost" id="btn-daily-clear">Clear pin (use deterministic)</button>
+              </div>
+              <p class="muted tiny">Publishing over a date that already has completed results asks for confirmation first.</p>
+            </div>
+
+            <div class="panel">
+              <h3>Recent challenges</h3>
+              <div class="table-wrap">
+                <table class="admin-table compact">
+                  <thead><tr><th>Date</th><th>Questions</th><th>Difficulty</th><th>Source</th></tr></thead>
+                  <tbody id="daily-history"><tr><td colspan="4" class="muted">Loading…</td></tr></tbody>
+                </table>
+              </div>
+              <h3 class="mt-1">Today's participants</h3>
+              <div id="daily-participants" class="muted small">—</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== USERS ===== -->
+        <section class="admin-section" id="sec-users" hidden>
+          <div class="notice" id="users-notice" hidden></div>
+          <div class="table-wrap">
+            <table class="admin-table" id="users-table">
+              <thead>
+                <tr><th>Display name</th><th>Email</th><th>UID</th><th>Joined</th><th>Status</th><th class="col-actions">Actions</th></tr>
+              </thead>
+              <tbody id="users-tbody"><tr><td colspan="6" class="muted">Loading…</td></tr></tbody>
+            </table>
+          </div>
+          <div class="table-foot">
+            <button class="btn btn-ghost btn-sm" id="users-more" hidden>Load more →</button>
+          </div>
+
+          <div class="panel mt-1">
+            <h3>Leaderboard moderation</h3>
+            <p class="muted small">Review the latest submissions and remove anything suspicious.</p>
+            <div class="table-wrap">
+              <table class="admin-table compact">
+                <thead><tr><th>Player</th><th>Score</th><th>Mode</th><th>When</th><th class="col-actions">Actions</th></tr></thead>
+                <tbody id="subs-tbody"><tr><td colspan="5" class="muted">Loading…</td></tr></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== ANNOUNCEMENTS ===== -->
+        <section class="admin-section" id="sec-announce" hidden>
+          <div class="panel-row">
+            <div class="panel">
+              <h3 id="ann-form-title">New announcement</h3>
+              <form id="announce-form">
+                <input type="hidden" id="ann-id" />
+                <label class="field"><span>Title</span><input type="text" id="ann-title" maxlength="80" required placeholder="New game mode available!" /></label>
+                <label class="field"><span>Message</span><textarea id="ann-body" maxlength="400" required placeholder="Tell players what's new…"></textarea></label>
+                <label class="check"><input type="checkbox" id="ann-active" checked /><span>Publish immediately</span></label>
+                <div class="btn-row">
+                  <button type="submit" class="btn btn-primary" id="btn-ann-save">Publish</button>
+                  <button type="button" class="btn btn-ghost" id="btn-ann-reset" hidden>Cancel edit</button>
+                </div>
+              </form>
+            </div>
+            <div class="panel">
+              <h3>Existing</h3>
+              <div id="ann-list" class="ann-list"><p class="muted">Loading…</p></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== LOGS ===== -->
+        <section class="admin-section" id="sec-logs" hidden>
+          <div class="table-wrap">
+            <table class="admin-table">
+              <thead><tr><th>When</th><th>Action</th><th>Target</th><th>Admin UID</th></tr></thead>
+              <tbody id="logs-tbody"><tr><td colspan="4" class="muted">Loading…</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+
+      </main>
+
+      <footer class="admin-foot">
+        GUESS THE FOOTBALLER Admin · Crafted with passion by <strong>Fahmid Islam Fahad</strong>
+      </footer>
+    </div>
+  </div>
+
+  <!-- ============ PLAYER FORM MODAL ============ -->
+  <div class="modal" id="modal-player" aria-hidden="true">
+    <div class="modal-card modal-wide" role="dialog" aria-modal="true" aria-labelledby="pf-title">
+      <button class="modal-close" data-close aria-label="Close">×</button>
+      <h3 class="modal-title" id="pf-title">Add footballer</h3>
+      <form id="player-form" novalidate>
+        <div class="grid-2">
+          <label class="field"><span>Full name *</span><input type="text" id="pf-name" required maxlength="60" placeholder="Lionel Messi" /></label>
+          <label class="field"><span>Nationality *</span><input type="text" id="pf-nationality" required maxlength="40" placeholder="Argentina" list="nat-list" />
+            <datalist id="nat-list"></datalist>
+          </label>
+          <label class="field"><span>Position *</span>
+            <select id="pf-position" required>
+              <option value="Goalkeeper">Goalkeeper</option>
+              <option value="Defender">Defender</option>
+              <option value="Midfielder">Midfielder</option>
+              <option value="Forward">Forward</option>
+            </select>
+          </label>
+          <label class="field"><span>Difficulty *</span>
+            <select id="pf-difficulty"><option value="easy">Easy</option><option value="medium" selected>Medium</option><option value="hard">Hard</option></select>
+          </label>
+          <label class="field"><span>Current club</span><input type="text" id="pf-current" maxlength="60" placeholder="Inter Miami" list="club-list" /><datalist id="club-list"></datalist></label>
+          <label class="field"><span>Shirt number</span><input type="number" id="pf-number" min="0" max="99" placeholder="10" /></label>
+          <label class="field"><span>Birth year</span><input type="number" id="pf-birth" min="1900" max="2020" placeholder="1987" /></label>
+          <label class="field"><span>Preferred foot</span>
+            <select id="pf-foot"><option value="">—</option><option>Left</option><option>Right</option></select>
+          </label>
+        </div>
+
+        <label class="field"><span>Previous clubs <em class="muted">(comma separated, career order)</em></span>
+          <input type="text" id="pf-clubs" placeholder="Barcelona, PSG, Inter Miami" />
+        </label>
+        <label class="field"><span>Career achievements <em class="muted">(comma separated)</em></span>
+          <input type="text" id="pf-ach" placeholder="World Cup Winner, Multiple Ballon d'Or Winner" />
+        </label>
+        <label class="field"><span>Playing style <em class="muted">(short phrase, used as a clue)</em></span>
+          <input type="text" id="pf-style" maxlength="120" placeholder="Left-footed playmaker with extraordinary close control" />
+        </label>
+        <label class="field"><span>Aliases / nicknames <em class="muted">(comma separated, min 4 characters each)</em></span>
+          <input type="text" id="pf-aliases" placeholder="Messi, Leo Messi, La Pulga" />
+        </label>
+        <div class="grid-2">
+          <label class="field"><span>Image URL (optional)</span><input type="url" id="pf-image" placeholder="https://…" /></label>
+          <label class="field"><span>Tags <em class="muted">(comma separated)</em></span><input type="text" id="pf-tags" placeholder="legend, argentina, forward" /></label>
+        </div>
+        <label class="check"><input type="checkbox" id="pf-active" checked /><span>Active (visible in the game)</span></label>
+
+        <p class="form-error" id="pf-error" role="alert"></p>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" data-close>Cancel</button>
+          <button type="submit" class="btn btn-primary" id="pf-save">Save footballer</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ============ PLAYER PREVIEW MODAL ============ -->
+  <div class="modal" id="modal-preview" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button class="modal-close" data-close aria-label="Close">×</button>
+      <div id="preview-body"></div>
+    </div>
+  </div>
+
+  <div id="toasts" class="toast-host" aria-live="polite"></div>
+
+  <script type="module" src="assets/js/admin.js"></script>
+</body>
+</html>
